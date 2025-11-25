@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Imadis.Recruitment.Console/Imadis.Recruitment.Console.csproj" />
+  <Project Path="Imadis.Recruitment.Tests/Imadis.Recruitment.Tests.csproj" />
+  <Project Path="Imadis.Recruitment/Imadis.Recruitment.csproj" />
+</Solution>
