@@ -1,4 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using Imadis.Recruitment;
 
-// TODO Instancier un candidat avec un nom et un prenom , puis afficher son nom complet dans la console
+Candidate candidate = new Candidate("Thibault", "MRGNR");
+
+Console.WriteLine($"Hello, World {candidate.GetFullName()}!");

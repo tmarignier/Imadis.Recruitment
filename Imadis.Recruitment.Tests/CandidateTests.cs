@@ -3,9 +3,15 @@
 public class CandidateTests
 {
     [Fact]
-    public void Test1()
+    public void CandidateTests_GetFullName()
     {
-    }
+        // Arrange
+        var candidate = new Candidate("John", "Doe");
 
-    // Créer un test unitaire qui vérifie que la méthode GetFullName retourne le nom complet au format "Firstname Lastname"
+        // Act
+        var actual = candidate.GetFullName();
+
+        // Assert
+        Check.That(actual).HasSameValueAs("John Doe");
+    }
 }
